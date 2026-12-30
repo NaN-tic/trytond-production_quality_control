@@ -69,3 +69,7 @@ msgstr "Crear control de qualitat"
 msgctxt "view:production:"
 msgid "Quality"
 msgstr "Qualitat"
+
+msgctxt "model:product.template-quality.template,string:"
+msgid "Product Template - Quality Template"
+msgstr "Plantilla de producte - Plantilla de qualitat"
